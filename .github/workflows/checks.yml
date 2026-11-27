@@ -1,0 +1,24 @@
+name: Collection checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  notebooks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check notebook syntax, links, and imported histories
+        run: python scripts/check_collection.py
+      - name: Install the small-model notebook dependencies
+        run: |
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install matplotlib ipykernel nbclient nbformat
+      - name: Run the four-neuron investigation
+        env:
+          MPLBACKEND: Agg
+        run: python scripts/run_notebook.py mechanistic-interpretability/mechanistic_investigation.ipynb

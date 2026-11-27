@@ -1,0 +1,30 @@
+[
+  {
+    "module": "adversarial-patches",
+    "repository": "ammylin/AIPI590-adversarial-patch",
+    "source_url": "https://github.com/ammylin/AIPI590-adversarial-patch",
+    "imported_commit": "b5ba9cdda249eafc603be0a7cd0ec8820c0d092f",
+    "history_preserved": true
+  },
+  {
+    "module": "explainability-decathlon",
+    "repository": "ammylin/AIPI590-decathlon-wk5",
+    "source_url": "https://github.com/ammylin/AIPI590-decathlon-wk5",
+    "imported_commit": "d310c6b36fcd784a125e477469fcd79e3c27ccaa",
+    "history_preserved": true
+  },
+  {
+    "module": "recidivism-explanations",
+    "repository": "ammylin/AIPI590-ML-court-wk4",
+    "source_url": "https://github.com/ammylin/AIPI590-ML-court-wk4",
+    "imported_commit": "c4981ffd10e5bb67ec52e4a25fdcbfedcfe08fa4",
+    "history_preserved": true
+  },
+  {
+    "module": "mechanistic-interpretability",
+    "repository": "ammylin/AIPI590_mechanistic_interpretability_wk7",
+    "source_url": "https://github.com/ammylin/AIPI590_mechanistic_interpretability_wk7",
+    "imported_commit": "8e93101d6c7711f5c27289d7fb772555a5e17cce",
+    "history_preserved": true
+  }
+]

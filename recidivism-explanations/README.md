@@ -1,10 +1,25 @@
-# AIPI 590: ML Court (Week 5)
+# Explaining a classroom recidivism prediction
 
-For this week's activity, I worked on using explainable AI techniques to defend a certain position. In this case, I was assigned to defend Case 3: Recidivism Prediction.
+My ML Court work uses SHAP and LIME to explain the same Random Forest prediction for a supplied case. The notebook retains the other course cases; [COURSE_NOTES.md](COURSE_NOTES.md) contains my original written analysis.
 
-## Results
-I used LIME and SHAP to explain Malik's prediction. The corrected model predicted no recidivism with a probability of about 0.391, compared with a baseline probability of about 0.449.
+[Read the notebook](machine_learning_court.ipynb) · [Open in Colab](https://colab.research.google.com/github/ammylin/aipi590-ml-investigations/blob/main/recidivism-explanations/machine_learning_court.ipynb)
 
-SHAP showed that Malik's limited prior convictions and lack of juvenile offenses lowered the predicted risk. The felony charge, age, and encoded race category increased the prediction somewhat. LIME showed the same general pattern using a local approximation around Malik's profile.
+## Setup
 
-The two methods use different approaches and may produce different feature weights. Their agreement supports the defense argument that the model's prediction follows identifiable learned patterns. However, the model has limited predictive performance, and these explanation methods describe model behavior rather than proving causation, accuracy, or fairness. Additional fairness analysis would be necessary.
+From the repository root:
+
+```sh
+cd recidivism-explanations
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt jupyterlab
+python -m jupyter lab
+```
+
+On Windows, activate with `.venv\Scripts\Activate.ps1` in PowerShell.
+
+Use Python 3.12. The full notebook downloads the Adult dataset from OpenML and the COMPAS dataset from ProPublica, and uses scikit-learn's bundled breast-cancer data for another supplied case. To focus on my contribution, start at Case 3, run its data/model cell and focus-instance cell, then run the SHAP/LIME explanation cell and read the interpretation. The explanation setup is self-contained in that cell. Explanations describe model behavior and do not establish fairness or causal effects.
+
+## Sources
+
+[Original repository](https://github.com/ammylin/AIPI590-ML-court-wk4) · [Credits](../CREDITS.md) · [All investigations](../README.md)
