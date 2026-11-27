@@ -22,4 +22,4 @@ Use Python 3.12. Data are generated in the notebook; no external dataset is need
 
 ## Sources
 
-[Original repository](https://github.com/ammylin/AIPI590-decathlon-wk5) · [Credits](../CREDITS.md) · [All investigations](../README.md)
+[Imported source](https://github.com/ammylin/aipi590-ml-investigations/tree/d310c6b36fcd784a125e477469fcd79e3c27ccaa) · [Credits](../CREDITS.md) · [All investigations](../README.md)

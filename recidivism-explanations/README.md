@@ -22,4 +22,4 @@ Use Python 3.12. The full notebook downloads the Adult dataset from OpenML and t
 
 ## Sources
 
-[Original repository](https://github.com/ammylin/AIPI590-ML-court-wk4) · [Credits](../CREDITS.md) · [All investigations](../README.md)
+[Imported source](https://github.com/ammylin/aipi590-ml-investigations/tree/c4981ffd10e5bb67ec52e4a25fdcbfedcfe08fa4) · [Credits](../CREDITS.md) · [All investigations](../README.md)

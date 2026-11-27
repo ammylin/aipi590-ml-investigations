@@ -2,23 +2,26 @@
   {
     "module": "adversarial-patches",
     "repository": "ammylin/AIPI590-adversarial-patch",
-    "source_url": "https://github.com/ammylin/AIPI590-adversarial-patch",
+    "source_url": "https://github.com/ammylin/aipi590-ml-investigations/tree/b5ba9cdda249eafc603be0a7cd0ec8820c0d092f",
     "imported_commit": "b5ba9cdda249eafc603be0a7cd0ec8820c0d092f",
-    "history_preserved": true
+    "history_preserved": true,
+    "original_repository_visibility": "private"
   },
   {
     "module": "explainability-decathlon",
     "repository": "ammylin/AIPI590-decathlon-wk5",
-    "source_url": "https://github.com/ammylin/AIPI590-decathlon-wk5",
+    "source_url": "https://github.com/ammylin/aipi590-ml-investigations/tree/d310c6b36fcd784a125e477469fcd79e3c27ccaa",
     "imported_commit": "d310c6b36fcd784a125e477469fcd79e3c27ccaa",
-    "history_preserved": true
+    "history_preserved": true,
+    "original_repository_visibility": "private"
   },
   {
     "module": "recidivism-explanations",
     "repository": "ammylin/AIPI590-ML-court-wk4",
-    "source_url": "https://github.com/ammylin/AIPI590-ML-court-wk4",
+    "source_url": "https://github.com/ammylin/aipi590-ml-investigations/tree/c4981ffd10e5bb67ec52e4a25fdcbfedcfe08fa4",
     "imported_commit": "c4981ffd10e5bb67ec52e4a25fdcbfedcfe08fa4",
-    "history_preserved": true
+    "history_preserved": true,
+    "original_repository_visibility": "private"
   },
   {
     "module": "mechanistic-interpretability",

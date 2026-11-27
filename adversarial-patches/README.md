@@ -22,4 +22,4 @@ Use Python 3.12 and a GPU runtime for the training sections when available. The 
 
 ## Sources
 
-[Original repository](https://github.com/ammylin/AIPI590-adversarial-patch) · [Credits](../CREDITS.md) · [All investigations](../README.md)
+[Imported source](https://github.com/ammylin/aipi590-ml-investigations/tree/b5ba9cdda249eafc603be0a7cd0ec8820c0d092f) · [Credits](../CREDITS.md) · [All investigations](../README.md)

@@ -8,3 +8,5 @@
 The course scaffolds link to [AIPI 590 course materials](https://github.com/AIPI-590-XAI/Duke-AI-XAI). The patch tutorial also links to [Phillip Lippe's original notebook](https://github.com/phlippe/uvadlc_notebooks/blob/master/docs/tutorial_notebooks/tutorial10/Adversarial_Attacks.ipynb).
 
 The [source manifest](sources.json) records the original repositories and exact imported commits. Full imported histories remain reachable in this repository. Packaging changes update navigation, local paths, dependency setup, and the missing SHAP/LIME initialization; saved experiment outputs have been retained rather than regenerated as part of the migration.
+
+Where an original repository is private, the source manifest links to its preserved commit in this public collection. Original repository names remain recorded for provenance.
